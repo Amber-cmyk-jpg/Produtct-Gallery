@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a2e0e6d6e2.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="announcement-bar" aria-live="polite">
+    <div class="announcement-slider">
+      <span class="announcement-text">🚚 Free Delivery all across Karachi 🇵🇰</span>
+      <span class="announcement-text">We Deliver what we show 📷 🤝</span>
+      <span class="announcement-text sale-announcement">⚡ FLASH SALE IS LIVE! ⚡✨</span>
+      <span class="announcement-text">
+        <a class="whatsapp-link" href="https://whatsapp.com/channel/0029VbBOEBd9mrGc4MBXee1c" target="_blank">
+          📦 Wholesale Orders and Bulk Pricing, Contact our WhatsApp
+        </a>
+      </span>
+    </div>
+  </div>
+  <header>
+    <h1>🛍️ Trendy Products</h1>
+    <input type="text" id="searchInput" placeholder="Search for products..." />
+  </header>
+
+  <div class="filters">
+  <button class="filter-btn active" data-category="all">All</button>
+  <button class="filter-btn" data-category="electronics">Electronics</button>
+  <button class="filter-btn" data-category="jewelery">Jewelery</button>
+  <button class="filter-btn" data-category="men's clothing">Fashion</button>
+</div>
+
+
+  <div id="productGrid" class="grid"></div>
+
+  <!-- 🛍️ Floating Cart Icon -->
+  <div class="floating-cart">
+  <i class="fas fa-shopping-cart"></i>
+  <span id="cartCount">0</span>
+</div>
+<!-- 🧾 Mini Cart Popup -->
+<div id="cartPopup" class="cart-popup">
+  <h3>Your Cart</h3>
+  <div id="cartItems"></div>
+  <div class="cart-total">
+    <h4>Total: $<span id="cartTotal">0.00</span></h4>
+  </div>
+  <button id="closeCart">Close</button>
+</div>
+
+
+  <!-- 🛍️ Modal -->
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img id="modalImg" src="" alt="Product" />
+      <div class="modal-text">
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+        <h3 id="modalPrice"></h3>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2025 Trendy Store — Built with ❤️ using HTML, CSS & JS</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
